@@ -13,7 +13,6 @@ Your data lives only in your browser and in the JSON backups you make yourself.
 
 ![screenshot](docs/screenshot.png)
 
-> UI is currently in Russian — English localization is on the roadmap.
 
 ## Features
 - 🎯 **Goals** — break a big goal into tasks, watch progress rings fill up, get a rough ETA, auto-celebration on completion 🏆
@@ -21,6 +20,8 @@ Your data lives only in your browser and in the JSON backups you make yourself.
 - 🕸 **Link graph** — goals ↔ tasks ↔ projects/tags, live physics, PNG export
 - 📊 **Analytics** — throughput, 12-week heatmap, average cycle time, streaks
 - ⏱ **Focus timer** — pomodoro 15/25/50, tied to a task, operation log
+- 🌐 **RU / EN interface** — switch in the topbar, travels with your JSON backup
+- ☀️ **Light "lab" theme** and ⚙️ settings panel (click your name in the sidebar)
 - ⌘K command palette · `/` search · `N` new task · `G` new goal · `1–4` views
 - 💾 JSON export/import, CSV export, clean start (`?blank`)
 
