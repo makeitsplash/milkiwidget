@@ -1,6 +1,6 @@
 services:
   milkiwidget:
-    image: ghcr.io/mlkiss/milkiwidget:latest
+    image: ghcr.io/makeitsplash/milkiwidget:latest
     ports:
       - "127.0.0.1:8000:8080"   # для LAN: "8000:8080"
     restart: unless-stopped

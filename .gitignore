@@ -2,5 +2,10 @@ milkiwidget-backup-*.json
 kiwi-ops-backup-*.json
 milkiwidget-tasks-*.csv
 milkiwidget-graph-*.png
+rebrand.rb
+goals.rb
+hotfix.rb
+*.bak
+*.bak2
 .DS_Store
 *.swp
