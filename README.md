@@ -47,8 +47,8 @@ or `docker compose up -d` with the `compose.yaml` from this repo.
 
 ## Roadmap
 - [ ] Sinatra + SQLite backend: sync across machines
-- [ ] English UI (i18n)
-- [ ] Light "lab" theme
+- [x] English UI (i18n)
+- [x] Light "lab" theme
 - [ ] Weekly report export to Markdown
 
 ## License
